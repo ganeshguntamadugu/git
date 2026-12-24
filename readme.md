@@ -1,3 +1,4 @@
 # Dosa
 * Soak & grind: Rinse rice and urad dal (plus optional fenugreek seeds), soak for 3–6 hours, then grind into a smooth, pourable batter.
-* Ferment
+* Ferment: Cover loosely and leave in a warm spot for 8–12 hours until risen and airy; stir in salt and adjust thickness with a splash of water.
+* Spread: Heat a tawa until water drops sizzle, lightly grease it, pour a ladle of batter in the center, and swirl outward into a thin circle.
