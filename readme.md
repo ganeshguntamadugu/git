@@ -10,3 +10,7 @@
 * Rest: Cover the dough with a damp cloth or lid and let it rest for 20–30 minutes so it stays soft and rolls easily.
 * Divide & roll: Pinch into golf-ball-sized portions, dust lightly with dry flour, and roll each ball evenly into a thin circle (~6–7 inches wide).
 * Roast & serve: Place on a hot tawa over medium-high heat; flip when small bubbles form, roast the second side until brown spots appear, and press gently with a cloth/spatula (or place briefly over direct flame) to puff up, then brush with ghee and serve warm.
+
+# Egg Dosa
+* Dosa batter
+* 2 eggs
