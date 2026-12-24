@@ -6,3 +6,4 @@
 * Serving: Taken that dosa to a plate and eat.
 
 # Chapathi
+* Knead the dough: Mix 2 cups whole wheat flour (atta) with a pinch of salt and 1 tsp oil (optional), gradually adding about ¾–1 cup warm water to knead into a soft, smooth, non-sticky dough.
