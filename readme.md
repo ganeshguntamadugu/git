@@ -14,3 +14,4 @@
 # Egg dosa
 * Dosa pindi
 * 3 eggs
+* apply karam
