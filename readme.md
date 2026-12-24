@@ -14,3 +14,4 @@
 # Egg Dosa
 * Dosa batter
 * 2 eggs
+* applied oil
