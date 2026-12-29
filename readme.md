@@ -21,3 +21,4 @@
 * Dosa batter
 * applied oil
 * applied masala
+* appled gharam masala
