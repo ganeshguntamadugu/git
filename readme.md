@@ -17,3 +17,6 @@
 * applied oil
 * apply karam
 
+# Masala Dosa
+* Dosa batter
+* applied oil
