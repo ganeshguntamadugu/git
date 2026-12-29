@@ -20,4 +20,3 @@
 # Masala Dosa
 * Dosa batter
 * applied oil
-* applied masala
