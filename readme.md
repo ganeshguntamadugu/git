@@ -20,3 +20,4 @@
 # Masala Dosa
 * Dosa batter
 * applied oil
+* chat masala
